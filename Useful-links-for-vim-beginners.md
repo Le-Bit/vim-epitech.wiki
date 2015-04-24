@@ -1,6 +1,6 @@
 First, install a good plugin manager, if you didn't. I advise you [vim-plug](https://github.com/junegunn/vim-plug)
 
-Next, you can install some plugins, here is some examples :
+Now, you can install some plugins, here is some examples (Read the vim-plug github page to understand how to install them) :
 * [ctrlp](https://github.com/kien/ctrlp.vim)
 * [lightline](https://github.com/itchyny/lightline.vim) (or [powerline](https://github.com/Lokaltog/vim-powerline))
 * [ucompleteme](https://github.com/vim-scripts/ucompleteme)
