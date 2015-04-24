@@ -7,7 +7,7 @@ Now, you can install some plugins, here is some examples (Read the vim-plug gith
 * [nerdtree](https://github.com/scrooloose/nerdtree)
 * [vim-signify](https://github.com/mhinz/vim-signify)
 * [conflit-marker](https://github.com/rhysd/conflict-marker.vim)
-* etc...
+* [And for more and more plugins...](http://vimawesome.com/)
 
 Useful links to begin with vim configuration :
 * http://dougblack.io/words/a-good-vimrc.html
